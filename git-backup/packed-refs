@@ -1,0 +1,5 @@
+# pack-refs with: peeled fully-peeled sorted 
+597d5eeb4735087a6e40d271466df469b7a64171 refs/heads/main
+e3c5964f36867d498f79471ab6b7568126d95aa6 refs/heads/replit-agent
+40ce8f955fbd4440194e431245b66bc807dffc61 refs/remotes/gitsafe-backup/main
+e3c5964f36867d498f79471ab6b7568126d95aa6 refs/replit/agent-ledger
